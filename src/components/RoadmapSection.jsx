@@ -8,8 +8,8 @@ const STAGES = [
     stateClass: 'done',
     title: 'Validação Técnica',
     description:
-      'Modelagem 3D da case, circuito integrado com ESP32-C3, sensor LiDAR validado em bancada e filtros de inclinação.',
-    highlights: ['CAD 3D da carcaça', 'Circuito ESP32-C3', 'Bancada LiDAR ToF', 'Filtros de inclinação'],
+      'Modelagem 3D da case, circuito integrado com ESP32, sensor LiDAR validado em bancada e filtros de inclinação.',
+    highlights: ['CAD 3D da carcaça', 'Circuito ESP32', 'Bancada LiDAR ToF', 'Filtros de inclinação'],
   },
   {
     code: '02',

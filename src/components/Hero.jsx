@@ -20,7 +20,7 @@ export default function Hero() {
           <p className="hero-reveal hero-subtitle">
             O GuiAR é um módulo inteligente acoplável e 100% offline que transforma qualquer
             bengala tradicional em uma ferramenta de detecção contra obstáculos aéreos. Equipado
-            com sensor LiDAR direcional, processamento embarcado no ESP32-C3, alerta tátil
+            com sensor LiDAR direcional, processamento embarcado no ESP32, alerta tátil
             discreto e case ergonômica com identificação em Braille, o dispositivo protege a
             região acima da cintura sem obrigar o usuário a trocar sua bengala atual.
           </p>
@@ -39,7 +39,7 @@ export default function Hero() {
           <div className="hero-reveal hero-specs-strip">
             <div className="hero-spec-item">
               <span className="hero-spec-value">100% Offline</span>
-              <span className="hero-spec-label">ESP32-C3 SuperMini</span>
+              <span className="hero-spec-label">Microcontrolador ESP32</span>
             </div>
             <div className="hero-spec-item">
               <span className="hero-spec-value">LiDAR ToF</span>

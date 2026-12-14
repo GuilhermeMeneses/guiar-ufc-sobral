@@ -116,7 +116,7 @@ export default function Footer() {
             </p>
             <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', maxWidth: '48ch' }}>
               Módulo inteligente acoplável e 100% offline para detecção de obstáculos aéreos com
-              sensor LiDAR direcional, processamento ESP32-C3 e alerta tátil discreto.
+              sensor LiDAR direcional, processamento ESP32 e alerta tátil discreto.
             </p>
           </div>
 

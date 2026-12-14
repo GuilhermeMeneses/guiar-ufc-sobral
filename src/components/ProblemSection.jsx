@@ -198,7 +198,7 @@ export default function ProblemSection() {
                 <li>
                   <CheckCircle2 size={19} color="#0284C7" style={{ flexShrink: 0, marginTop: 2 }} />
                   <span>
-                    <strong>Engenharia nacional acessível:</strong> componentes padronizados (ESP32-C3,
+                    <strong>Engenharia nacional acessível:</strong> componentes padronizados (ESP32,
                     LiDAR ToF) e manufatura aditiva em ASA + TPU 95A.
                   </span>
                 </li>

@@ -123,7 +123,7 @@ export default function LidarSimulator() {
             fontWeight: 700,
           }}
         >
-          Filtro Pendular ESP32-C3: {pendulumFilter ? 'ATIVO (±18°)' : 'DESATIVADO'}
+          Filtro Pendular ESP32: {pendulumFilter ? 'ATIVO (±18°)' : 'DESATIVADO'}
         </button>
       </div>
 
@@ -233,7 +233,7 @@ export default function LidarSimulator() {
               <rect x="-11" y="-5" width="22" height="10" rx="2" fill="#CBD5E1" stroke="#0F172A" strokeWidth="1.2" />
               <rect x="-10" y="-17" width="20" height="34" rx="5" fill="#2563EB" stroke="#0F172A" strokeWidth="1.6" />
               <circle cx="0" cy="-7" r="3" fill="#E0F2FE" />
-              {/* ESP32-C3 telemetry status LED */}
+              {/* ESP32 telemetry status LED */}
               <circle cx="0" cy="7" r="2.6" fill={telemetry.ledColor} stroke="#FFFFFF" strokeWidth="0.8" />
             </g>
 
@@ -407,7 +407,7 @@ export default function LidarSimulator() {
               </div>
             </div>
             <div className="telemetry-cell">
-              <div className="telemetry-label">Latência ESP32-C3</div>
+              <div className="telemetry-label">Latência ESP32</div>
               <div className="telemetry-val">{telemetry.latencyMs}</div>
             </div>
             <div className="telemetry-cell">

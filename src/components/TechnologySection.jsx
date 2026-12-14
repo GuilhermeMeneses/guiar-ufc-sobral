@@ -79,16 +79,16 @@ export default function TechnologySection() {
                 <span className="bento-pillar-tag">PILAR 02 • FIRMWARE EMBARCADO</span>
               </div>
               <h3 className="bento-title">
-                Processamento Embarcado 100% Offline (ESP32-C3)
+                Processamento Embarcado 100% Offline (ESP32)
               </h3>
               <p className="bento-text">
-                Microcontrolador ESP32-C3 SuperMini com firmware proprietário e filtros digitais de
+                Microcontrolador ESP32 com firmware proprietário e filtros digitais de
                 inclinação e distância que eliminam falsos positivos do movimento pendular da
                 caminhada. Resposta em milissegundos sem depender de internet, celular ou Bluetooth.
               </p>
             </div>
             <div className="bento-spec-footer">
-              <span className="spec-pill">ESP32-C3 SuperMini</span>
+              <span className="spec-pill">ESP32</span>
               <span className="spec-pill">Filtro Pendular Digital</span>
               <span className="spec-pill">Latência &lt; 15 ms</span>
             </div>

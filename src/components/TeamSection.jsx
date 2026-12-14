@@ -8,7 +8,7 @@ const TEAM_MEMBERS = [
     name: 'Átila Oliveira',
     role: 'Sistemas & Firmware',
     detail:
-      'Arquitetura de firmware embarcado no ESP32-C3, filtros digitais de inclinação e resposta em tempo real.',
+      'Arquitetura de firmware embarcado no ESP32, filtros digitais de inclinação e resposta em tempo real.',
     isAdvisor: false,
   },
   {
